@@ -19,9 +19,9 @@ I'm an **MCA student and aspiring full-stack developer** who enjoys building pra
 
 | Project | Description | Tech |
 |---|---|---|
-| [QuickBite Campus](https://github.com/KirsaanFakurudeen/quickbite-campus) | Canteen pre-ordering prototype with separate student, canteen-staff and admin interfaces and order-lifecycle states (mock data) | React, Vite, JavaScript, Figma |
-| [Campus Grievance Portal](https://github.com/KirsaanFakurudeen/campus-grievance-portal) | Full-stack portal to report and track campus infrastructure problems, with role-based access for four user types and 140+ automated tests | React, Node.js, Express, MongoDB Atlas |
-| [Long-Tail Destination Network](https://github.com/KirsaanFakurudeen/long-tail-destination-network) | Connector service that treats each forum or community as a catalogue entry, with safe retries and per-destination posting rules; 291 automated tests | Python, FastAPI, Docker |
+| **QuickBite Campus** | Canteen pre-ordering prototype with separate student, canteen-staff and admin interfaces and order-lifecycle states (mock data) | React, Vite, JavaScript, Figma |
+| **Campus Grievance Portal** | Full-stack portal to report and track campus infrastructure problems, with role-based access for four user types and 140+ automated tests | React, Node.js, Express, MongoDB Atlas |
+| **Long-Tail Destination Network** | Connector service that treats each forum or community as a catalogue entry, with safe retries and per-destination posting rules; 291 automated tests | Python, FastAPI, Docker |
 
 ## 🏆 Highlights
 
